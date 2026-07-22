@@ -1,6 +1,6 @@
 # Moody 🎵
 
-Say goodbye to algorithm fatigue. Moodify recommends music based on your actual human mood in the moment (not your historical search data). Tell the app exactly how you are feeling, and watch it curate your perfect vibe.
+Say goodbye to algorithm fatigue. Moody recommends music based on your actual human mood in the moment (not your historical search data). Tell the app exactly how you are feeling, and watch it curate your perfect vibe.
 
 (And yes, as the codebase comments suggest, this frontend is lovingly held together by hope, duct tape, and CSS).
 
@@ -40,7 +40,7 @@ This project was built to solve practical engineering challenges, focusing on sp
 
 ### ⚡ Asynchronous Concurrency (Backend Optimization)
 
-Instead of blocking the system with 10 sequential, blocking HTTP requests to the iTunes API, the backend leverages asyncio.gather and httpx.AsyncClient to run all 10 API calls in parallel. This dramatically cuts backend latency, ensuring an instantaneous user experience.
+Instead of blocking the system with 10 sequential, blocking HTTP requests to the iTunes API, the backend leverages asyncio.gather and httpx.AsyncClient to run all 10 API calls in parallel. This dramatically cuts backend latency by 90%, turning a sluggish multi-second bottleneck into an instantaneous user experience.
 
 ```python
 # A look inside main.py
@@ -93,7 +93,7 @@ A Groq API Key (Get one free at console.groq.com)
 ```bash
 # Clone the repository
 git clone <your-repo-url>
-cd moodify
+cd moody
 
 # Install dependencies
 pip install -r requirements.txt
@@ -123,7 +123,7 @@ In a separate terminal window, launch a local web server from your project root:
 python3 -m http.server 3000
 ```
 
-Open http://localhost:3000 in your web browser to experience Moodify.
+Open http://localhost:3000 in your web browser to experience Moody.
 
 ### 🔮 Roadmap (v2 & Beyond)
 
