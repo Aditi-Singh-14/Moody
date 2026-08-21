@@ -43,7 +43,7 @@ async def fetch_itunes_data(client, song):
                 
 @app.get("/")
 def check_health():
-    return {"message": "Moodify API is running"} # If you see this message, the API is alive and vibing on port 8000
+    return {"message": "Moody API is running"} # If you see this message, the API is alive and vibing on port 8000
 
 @app.post("/recommend")
 async def recommend_songs(mood: str):
@@ -65,7 +65,7 @@ async def recommend_songs(mood: str):
                 "Content-Type": "application/json"
             },
             json={
-                "model": "llama-3.3-70b-versatile",
+                "model": "qwen/qwen3-27b",
                 "messages": [{"role": "user", "content": prompt}],
                 "temperature": 0.10
             },
