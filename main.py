@@ -65,7 +65,7 @@ async def recommend_songs(mood: str):
                 "Content-Type": "application/json"
             },
             json={
-                "model": "qwen/qwen3-27b",
+                "model": "qwen/qwen3.6-27b",
                 "messages": [{"role": "user", "content": prompt}],
                 "temperature": 0.10
             },
